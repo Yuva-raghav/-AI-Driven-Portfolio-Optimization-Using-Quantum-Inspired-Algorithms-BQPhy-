@@ -1,0 +1,15 @@
+# =============================================================================
+# AI-Driven Portfolio Optimization — Dependencies
+# =============================================================================
+# 
+# Core requirement: NumPy (for matrix operations and linear algebra)
+# BQPhy SDK is optional — the code includes a local QIEO fallback engine
+#
+# Install: pip install -r requirements.txt
+# =============================================================================
+
+numpy>=1.21.0
+
+# Optional: Install BQPhy SDK if you have an active license
+# pip install bqphy
+# Visit: https://bqpsim.com for SDK access
